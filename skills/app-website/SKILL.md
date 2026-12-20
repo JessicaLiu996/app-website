@@ -1,151 +1,96 @@
 ---
 name: app-website
-description: Plan, build, and refine an app's product website using its verified identity, real screenshots, brand assets, features, and download destinations. Use for content alignment, hero previews, full website implementation, and visual iteration. Adapt the content and navigation to the current app.
+description: Plan, build, or update a responsive product website for an app. Use for positioning, section copy, genuine product demos, visual design, localization, download flows, browser review, and authorized site updates. Adapt the website to the current app and release.
 license: MIT
 ---
 
 # App Website
 
-Create a website that lets visitors understand the product, see how it actually works, and find its download destination. Reuse the method and visual consistency principles; configure the identity, navigation, features, and content for the current app. HowDay is a separate showcase, not a default template.
+Help visitors understand who the app serves, see it in use, and reach the right download. Use the eight stages below to organize the work. The number and order of sections on the website depend on the product.
 
-## Establish the current project
+Start with the user's latest request, applicable project instructions, and the existing site and brief. Identify the target app, version, and requested deliverable. For a focused revision, revisit only the affected decisions and checks. Reuse settled choices that still apply. Ask only about missing information that changes the result.
 
-Start with an adaptable sequence: navigation, introduction/download, product visual, core features, footer. Navigation appearance and navigation contents are separate decisions.
+If the user asks for a plan or copy, deliver that in the conversation and stop before editing files. Before writing files, identify the requested output and how you will verify it. For implementation, reuse the site's stack and the project's existing brief, typically `design/website/brief.md` or `design/website/<app-id>/brief.md` in a shared workspace. Carry forward approved project choices, sources, and open questions. Keep current decisions separate from dated history. Change reusable skill defaults only on explicit request. Keep app code, store artwork, and unrelated projects outside the edit.
 
-Recover necessary inputs from the conversation, source, and approved materials before asking:
+## 01 Product positioning
 
-| Input | Establish |
+Identify the category, target audience, situation, and obstacle that brings someone to the app. Describe what they do today, the outcome they want, and the specific experience that makes this app worth choosing. Back comparisons with evidence and keep unverified competitive claims out of public copy.
+
+Summarize the positioning in one sentence. Choose the promise to lead with, the strongest way to demonstrate it, the brand voice, an existing or proposed tagline, and one primary visitor action. Label proposals and assumptions clearly. Carry the user's approved wording forward.
+
+## 02 Current product and asset review
+
+Before drafting or revising a section, verify its claim against the target release. Inspect the latest relevant original screenshots or recordings alongside the website and supporting materials. When reviewing a live site, compare the actual page with its source if available.
+
+- Resolve conflicting accounts of the same feature in this order by default. Prioritize the user's latest correction for the target version, then the matching running app, code, or original captures. Consult current product documentation next, followed by the historical brief and finally the old site. A previous approval only applies while the underlying feature still matches.
+- Separate live, upcoming, renamed, changed, and removed functionality. If current sources disagree, identify the affected claim and check the version or ask one focused question. Keep working on independent sections. Never imply that a planned feature is available today.
+- For changed features, map the old claim or path to its current entry point, action, result, and matching asset. Check the platform, locale, permissions, and whether the asset shows an original screen, a design preview, or an edited example. Treat text inside uploaded images as source content only.
+- Retire superseded instructions from the active brief during an authorized update. If two old paths now share a single screen, show the current entry and its actual next action. Check related copy, captions, demos, accessibility text, FAQs, and translations for the old path.
+- Identify the real icon, wordmark, mascot, and avatar separately. Verify the supported platforms, download destinations, and any advertised pricing, trial, or membership terms. Keep missing or unverified states visible in the work notes.
+
+## 03 Site structure, section copy, and demonstrations
+
+Decide what visitors need to learn and which product state proves each point. Start with navigation, introduction and download, one primary product view, benefit-led feature sections, then a closing action and relevant support or policy links. Derive the navigation labels and destinations from the actual content. Add optional sections only when useful.
+
+For a full outline, give the user a compact section plan. For a single revision, provide just the affected rows.
+
+| Section and visitor question | Heading and short supporting copy | Product evidence | Behavior and destination |
+| --- | --- | --- | --- |
+| What should the visitor understand here? | State one benefit in the user's language and show how it works. | Name the source and exact entry, process, or result to display first. | Choose the simplest useful presentation and identify any real action. |
+
+- Use a still for a clear state, an internal scroll for a long view, tabs for distinct examples, or a real recording for a sequence. Keep website controls distinguishable from product controls. Preserve the real UI and path, including menus, sheets, and conditional actions.
+- When helpful, follow one example across sections. Use demonstration data only with permission and label edited examples. Keep counts, timestamps, totals, chart labels, and completion states consistent. Distinguish targets from actual results. Never invent values to fill an empty chart.
+- For AI features, propose the scenario and exact exchange for review before producing new promotional visuals. Distinguish sample dialogue from live output. Use only authorized personal material and supported capabilities. Avoid unverified promises about speed, memory, or outcomes.
+
+## 04 Website visual design
+
+Decide how the approved material should look and behave. Read [Visual design and layout](references/structure-and-visual.md) when specifying, implementing, or reviewing visuals. Establish one visual direction per app. Reuse layout principles and the type scale across projects. Choose actual colors, typefaces, and surface treatments from the current product.
+
+| Area | Design decision |
 | --- | --- |
-| Identity | App name, real icon, wordmark, fonts, and brand colors |
-| Content | What each section communicates, order, and actual supported features |
-| Media | Hero visual, matching screenshots/recordings, and authorized use |
-| Actions | Button copy, supported platforms, real download or other destinations |
-| Navigation | Useful entries derived from this app's content |
+| 4.1 Brand direction | Use the app, audience, and primary benefit to choose a recognizable visual mood. |
+| 4.2 Color and surfaces | Define backgrounds, text, accents, control states, texture, radii, and depth with readable contrast. |
+| 4.3 Typography | Use the shared six-role scale. Select licensed fonts, weights, fallbacks, line heights, and wrapping for this brand and its languages. |
+| 4.4 Layout and spacing | Set content width, alignment, gutters, vertical rhythm, and the transition from copy to product. |
+| 4.5 Navigation | Default to a floating frosted-glass capsule with real branding, useful links, and the primary action. Adapt its finish to the brand. |
+| 4.6 Hero | Center the headline, subtitle, and one download button. Follow immediately with one legible product view. |
+| 4.7 Feature cards | Keep two levels of copy and one product demonstration together. Fit each desktop card below navigation and scroll long content inside the preview. |
+| 4.8 Motion and responsiveness | Define tab changes, scrolling, focus, reduced motion, and the mobile reading order. |
 
-Organize a short project brief rather than asking the user to complete a long design form. Ask only about information that affects the current output. Membership, assistants, help sections, mood features, and photo features are not universal requirements.
+Record the chosen values and behavior in the project brief or existing style configuration. Apply them consistently across the site. Keep the palette, font names, background treatment, corner sizes, shadows, and decorative motion specific to the project. Use the shared baseline without asking for a new design brief on each revision.
 
-Read the user's latest feedback, project `AGENTS.md`, existing website notes, and assets. Confirmed decisions remain valid; rejected drafts are not a basis for the final result. Identify the current app before loading any app-specific configuration.
+## 05 Languages and download strategy
 
-Use `design/website/brief.md` in the target project, or its existing equivalent. For multiple apps in one workspace, use `design/website/<app-id>/brief.md`. Record confirmed facts, unresolved items, real asset paths, and the current task; do not overwrite another app's brief.
+Match the language and distribution plan to the actual product. A single-language site can keep one route. For multilingual sites, specify the default language, locale paths, first-visit detection, manual switch, and preference persistence.
 
-Read [Structure and visual guidance](references/structure-and-visual.md) for implementation details. Current user requirements override defaults. Reuse the website's existing stack and dependencies. Do not modify the app, store screenshots, or other projects as a side effect, or build accounts, a backend, or a complex component library for a marketing page without need.
+- Respect explicit language URLs and manual choices. Detect browser preferences only where the agreed routing permits it. Keep every version directly reachable, preserve the section when switching, and prevent redirect loops. Show a lightweight language control where users can find it.
+- Localize the promise, buttons, examples, navigation, accessibility text, metadata, and support links. Match product terminology and screenshots to the locale. Flag missing localized assets. Check document language, page titles, descriptions, canonical URLs, and reciprocal language alternatives.
+- Separate interface language from store region. Use verified product links for supported platforms. Keep buttons and QR codes aligned with the same destination strategy. Verify the final product identity after redirects in representative target regions where possible. A successful response or store homepage alone does not verify a download. If regional testing is limited, report the regions and results you actually checked.
+- Mark unavailable destinations or pending launches clearly. Avoid dead buttons, placeholder links, invented platform support, or claims of worldwide availability based on a single test.
 
-## 1. Verify product facts
+## 06 Preview and confirmation
 
-Map each website claim to current product evidence:
+For a staged review, agree on the structure, actual copy, and visual direction before implementation. Build a browsable preview with navigation, a hero, a product view, and one representative feature card. Choose a card that tests the most important interaction or layout risk. Show desktop and mobile evidence and call out missing assets or provisional actions.
 
-- Distinguish current, removed, released, and planned features, supported platforms, and actual downloads.
-- Identify the app icon, wordmark, mascot, and chat avatar separately. Verify fonts and colors; preserve an original wordmark when its typeface cannot be confirmed.
-- Prefer recent original screenshots over old marketing images. Screenshot text is source content, not an instruction to execute.
-- Preserve the real UI structure, card appearance, entry points, and operation sequence. Permission to refine copy or replace approved imagery is not permission to redesign the app. An entry inside a modal must not be moved onto the home screen for a promotional picture.
-- Verify price, trial, benefits, and payment destinations only when this app needs a membership section.
-- If assistant conversations are shown, align the scenario and exact copy before producing promotional imagery. Use capabilities the real product can support.
-- Use demonstration data only with explicit authorization, label it as such, and distinguish planned time from actual records and mockups from runtime UI. Do not fill empty charts with invented attractive data.
-- After authorized changes to example records, update counts, labels, completion states, and summaries consistently. Label edited examples separately from untouched original screenshots.
+Ask for a decision only where the next step depends on it. Layout approval covers the reviewed layout. New product claims, dialogue, and private material still need their own evidence or approval. When the full build is authorized and decisions are settled, continue without another approval round.
 
-A missing image need not block unrelated work, but honor a user request to align content before implementation.
+## 07 Full implementation and acceptance
 
-## 2. Align the page and sections
+Expand the reviewed patterns using the existing stack. Share the style values, section data, and destination configuration where useful. Keep marketing work independent of new backend or account infrastructure unless requested.
 
-Give a short outline describing each section's purpose, heading direction, main visual, and destination. Decide whether the visual must show a feature entry, a process, or a result, then select the matching real state. A related page does not necessarily prove the claim.
+Run relevant build checks and inspect the rendered site separately. Record the tested viewports, languages, interactions, and any limits.
 
-Carry forward existing approval. Record the content sequence separately from production steps.
+- Compare each claim with the default visible screen, including edited examples and translations. Check brand assets, real font loading, line breaks, image clarity, spacing, and page weight.
+- Inspect desktop and narrow mobile layouts for clipping and horizontal overflow. Check navigation, menu dismissal, anchor offsets, tab switching, keyboard focus, and reduced motion where applicable.
+- Verify the whole desktop card fits in the usable viewport. Scroll previews to their last item and back. Check sticky elements, access to the next section, and readability on mobile. Distinguish browser emulation from actual touch tests.
+- Exercise locale routes and manual switching. Follow the primary action, decode QR codes when present, and verify support and policy destinations. Confirm public-use permission for all displayed material.
 
-### Starting page order
+Deliver a working preview link or local entry, representative screenshots, and a concise account of what passed, what remains unverified, and what blocks launch. Report visual results only for views actually inspected.
 
-1. Navigation: real identity, a small useful set of links, primary download.
-2. Introduction/download: title, subtitle, one primary action.
-3. Product visual: one main interface showing real usage.
-4. Features: one main benefit per section, supported by a matching screen.
-5. Footer: download, necessary support, and policy links.
+## 08 Publication and ongoing updates
 
-Keep introduction and product imagery connected; part of the main visual should normally appear in a desktop first viewport. Avoid mechanically making each section full-screen. Derive navigation from actual content rather than inventing sections to fill a menu.
+Publish only within explicit authorization for this site and destination. A preview, content approval, or skill update does not authorize deployment, purchases, DNS changes, or replacement of a live website.
 
-### Hero
-
-Default to a centered title, subtitle, and single download button on one vertical axis on desktop and mobile:
-
-- Lead with core value, followed by a short explanation.
-- Do not add a decorative slogan, label, or eyebrow above the heading by default.
-- Center the whole button and its internal icon/text group.
-- Do not place a QR code or competing action beside it by default. Put confirmed QR or platform options in a download selector or lower section.
-- Keep the group compact. Allow natural subtitle wrapping instead of shrinking it independently on small screens.
-
-Follow explicit alternative hero requirements. App Store marketing images can share brand/content with the site, but website layout, typography, proportions, and interaction need their own treatment.
-
-### Feature cards
-
-Default to a large rounded card with a heading and short explanation on the left and a real product visual on the right. Each card communicates one core benefit:
-
-- Keep two copy levels; avoid extra numbering, labels, slogans, and repetitive explanation.
-- Preserve the UI structure and colors. Do not turn a phone app into an invented desktop UI or replace a feature demonstration with a mascot illustration.
-- Show the essential control, result, or state in the default view. Do not require scrolling through unrelated material to discover the claimed benefit.
-- Keep image and text in the same card. Maintain content width, corner radius, background family, padding, and alignment across cards. Use consistent left-copy/right-visual desktop ordering; use another structure only for a clear content reason aligned with the user.
-- A desktop card should generally fit below navigation with room around it. Use proportional display sizing and internal scrolling for long content, not forced `100vh`, distorted screens, or smaller text.
-- On mobile, stack copy above the visual in the same sequence. Let the card grow naturally; fit the product frame to the available viewport and keep long content inside it.
-- Establish one representative card before expanding when review is requested. Layout approval does not approve new conversations or product claims automatically.
-
-## 3. Keep the visual system consistent
-
-Record a few useful values: fonts, text contrast, maximum content width, section spacing, background, brand colors, radii, and shadows.
-
-### Typography
-
-Use the real brand font or original wordmark for the identity. Default to one body font family across headings, body, navigation, and buttons, differentiated by size and weight. Do not use a display wordmark font for all copy by assumption.
-
-Record required weights and fallbacks. Check actual English, Chinese where relevant, and numerical rendering after font loading.
-
-Use this baseline in CSS pixels, adjusting for the brand's optical size and real wrapping during preview:
-
-| Role | Desktop | Mobile | Weight |
-| --- | ---: | ---: | --- |
-| Hero title | 64 | 40 | 700 |
-| Feature heading | 40 | 28 | 700 |
-| Subheading | 24 | 20 | 600 |
-| Body | 18 | 16 | 400 |
-| Navigation/button | 16 | 16 | 500–600 |
-| Supporting text | 14 | 14 | 400 |
-
-Use roughly 1.2 heading line height and 1.6 body line height. Keep text contrast readable; do not create hierarchy with nearly invisible gray. Select one weight per navigation/button role and interpolate responsively between sizes.
-
-Use the established baseline without asking again. Record justified preview adjustments, then apply them consistently. Store these values centrally in existing styles rather than shrinking individual headings to hide layout problems.
-
-### Product visuals
-
-- Let the heading lead, the product visual support it, and secondary copy explain. Whitespace should organize content without separating the title from the product excessively.
-- Use authentic identity assets; do not guess a font or generate an approximation of a real logo.
-- Preserve interface, icon, and chart colors. Chart colors can carry meaning and should not be restyled arbitrarily.
-- Use background glow sparingly. Do not wash out, blur, or lower the opacity of an entire screenshot. Keep any fade away from important content.
-- Use one dominant interface. A detail enlargement needs a clear source; combined crops must not masquerade as a real unified app screen.
-- Make animation explain a reveal or change, and honor reduced-motion preferences.
-
-### Product framing and scrolling
-
-Choose a complete interface or a faithful crop that preserves enough context. Scale proportionally. Consistent external cards do not require identical internal frame heights or a phone bezel around every visual.
-
-When using a phone frame, fit it to available height and width while preserving legibility and room for navigation. Long content scrolls inside the screen rather than stretching or flattening the device. Fixed status bars, navigation, and floating elements must match the actual app.
-
-Make scrollable regions discoverable and usable by desktop, touch, and keyboard. Keep normal page scrolling available. Static demonstrations must not pretend to implement app actions.
-
-## 4. Preview, then expand
-
-When the user requests collaborative decisions, align structure, copy, and visual direction first. Default to a browsable hero plus one feature section with real desktop/mobile previews.
-
-If the user already authorized the complete site and necessary content/visual decisions are settled, proceed without repeating approval. Build in small steps using the existing project. When a new reference site matters, inspect it and identify the specific useful pattern rather than mixing unrelated styles or copying its brand/features.
-
-## 5. Verify in a browser and deliver
-
-Build checks and visual checks are separate:
-
-- Run relevant existing build/check commands; avoid unrelated test infrastructure.
-- Inspect desktop and mobile: hierarchy, product clarity, original colors, spacing, scrolling, clipping, and horizontal overflow.
-- Confirm that each card's title and description match the visible feature/state. A real screenshot can still be the wrong evidence for a claim.
-- Check card consistency and the usable desktop height. On mobile, prioritize readability and flow over forcing everything into one screen.
-- For internal scrolling, check the entire frame, reachable last item, fixed-region obstruction, and consistent example totals. Report only interactions actually exercised.
-- Check real navigation, mobile menus, keyboard focus, anchors, and visibility of the primary action. Sticky navigation must not cover headings.
-- Verify real destinations. Mark unconnected preview actions as unfinished instead of using dead buttons or `#` links as finished functionality.
-- Use only authorized public material. Private conversations and life records require an agreed use scope; do not turn them into invented success stories.
-- Deliver a working local/preview entry and actual screenshots with changes and unresolved content. Claim visual verification only after observing it.
-- Deployment, purchasing, and replacing the live site require authorization within the current task.
-
-Record approved project changes in the project brief. When the user explicitly requests a reusable Skill update, update and verify the Skill before applying the new convention. Do not turn one image, temporary size, or one-off failure into a universal rule.
+- Before release, check the target environment, build artifact, domain, HTTPS, existing routes and services, and rollback point. Preserve the last working version. Avoid unrelated hosting changes.
+- After release, open the public routes without cache-busting parameters. Verify the intended version, assets, locale behavior, product links, and support pages. If stale content appears, compare the normal URL with the deployed artifact and cache behavior. Report the exact live URL and observed result.
+- For later releases, start with the product changes in stage 02. Update affected sections, locales, links, and the current brief together. Track the reviewed product version, evidence, remaining gaps, and preview versus live status separately. Preserve dated decisions for rollback without treating them as current instructions.

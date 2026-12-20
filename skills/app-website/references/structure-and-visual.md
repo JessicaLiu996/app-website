@@ -1,38 +1,68 @@
-# Structure and visual guidance
+# Visual design and layout
 
-Apply these patterns to the current app's verified content and brand. They describe useful layout decisions, not mandatory sections or copied product features.
+Use this reference for stage 04. Stage 03 selects the message and the actual product state. Here, decide what visitors see first, how they explore the evidence, and how the same content reads on a smaller screen.
 
-## Floating navigation
+## 4.1 Brand direction
 
-Use a centered, rounded, light capsule with space around it when appropriate. Place the real identity at the left, a few useful entries in the middle, and the main action at the right. A subtle shadow or translucency can separate it from the page while preserving contrast.
+Inspect the app icon, wordmark, current screens, and approved brand materials alongside the audience and product promise. Choose two or three qualities and translate them into visible decisions. For example, a quiet reading experience may call for generous margins and restrained movement. A detail-heavy editor may benefit from a larger crop of the active tool.
 
-Collapse secondary entries on mobile while keeping identity and the primary action visible. The menu needs a close action and keyboard access. Allow for long names, zoom, anchor offsets, and narrow screens.
+Keep original identity assets intact. When the wordmark font is unknown, use the supplied wordmark. Avoid generating approximate logos or borrowing another app's identity. Share verified assets with store marketing where useful, but compose the web page for its own viewport and interactions.
 
-## Introduction and product visual
+When using a new reference, inspect its current page and identify the specific pattern worth adopting. Earlier references include [Doubao](https://www.doubao.com/download/desktop) for floating navigation, [WorkBuddy](https://www.workbuddy.cn/) for the introduction-to-product sequence, and [flomo](https://flomoapp.com/) for concise benefit copy. These sites can change. Use only patterns that fit the current app.
 
-Follow the [hero guidance](../SKILL.md#hero): clear title, short explanation, one centered primary action, then a real product visual. Do not invent unsupported platforms or downloads.
+## 4.2 Color and surfaces
 
-Choose recent screenshots or recordings. Keep one main visual, preserve proportions, and use a better source rather than sharpening a low-resolution image to pretend details exist. Follow [framing and scrolling](../SKILL.md#product-framing-and-scrolling) for device displays and long content.
+Define the page, card, primary and secondary text, action, focus, and selected-state colors from the current brand. Choose solid, textured, translucent, or gradient surfaces to support the product. Decide the radius, borders, and shadow strength together. Check contrast over the real background, including content passing under a sticky header.
 
-## Feature sections
+Keep app screenshots and meaningful chart colors intact. Place ambient effects behind the product. Keep fades away from controls and important results. Use one primary action treatment and a clear hierarchy for secondary actions.
 
-Use the [feature card guidance](../SKILL.md#feature-cards): one card, two copy levels, real evidence, consistent desktop left/right arrangement, and stacked mobile flow. The frame's default state should expose the feature being discussed.
+## 4.3 Typography
 
-## Small set of project values
+Use the real wordmark or verified brand face for the identity. Default to one text family with appropriate script fallbacks for the rest of the site. Choose available, licensed fonts for this project. Document the weights and fallbacks required by each language.
 
-| Value | Basis |
-| --- | --- |
-| Brand and body fonts | Original assets, verified font identity, usable licensed fonts and fallbacks |
-| Text hierarchy | The Skill's desktop/mobile baseline, checked with real wrapping |
-| Width and spacing | Readable desktop width, no mobile overflow, aligned content edges |
-| Colors | Verified brand values and actual product semantics |
-| Containers and motion | Clarify grouping or state without weakening product visibility |
-| Download action | Consistent styling and actual destination |
+Start with this scale in CSS pixels.
 
-Record values in the existing CSS/configuration. An independent design-system project is not required.
+| Role | Desktop | Mobile | Weight |
+| --- | ---: | ---: | --- |
+| Hero title | 64 | 40 | 700 |
+| Feature heading | 40 | 28 | 700 |
+| Subheading | 24 | 20 | 600 |
+| Body | 18 | 16 | 400 |
+| Navigation and buttons | 16 | 16 | 500–600 |
+| Supporting text | 14 | 14 | 400 |
 
-## Visual references
+Start near 1.2 line height for headings and 1.6 for body copy. Use a consistent weight per role. Interpolate between desktop and mobile sizes. After fonts load, inspect real headings, long translations, numerals, and punctuation. Resolve poor breaks through copy, width, or shared scale adjustments. Avoid shrinking a single heading to make one card fit.
 
-The original workflow drew on the floating navigation of [Doubao](https://www.doubao.com/download/desktop), the introduction-to-product sequence of [WorkBuddy](https://www.workbuddy.cn/), and the concise feature communication of [flomo](https://flomoapp.com/). These sites can change; inspect them if using them for a current decision. They are visual references only, not bundled assets, dependencies, or templates to reproduce.
+## 4.4 Layout and spacing
 
-Judge the result by what a visitor reads first, where attention goes next, and why the next section is useful. Inspect at least a typical desktop and a narrow mobile viewport; repeat only to resolve actual issues.
+Set a readable maximum width, page gutters, column gap, card padding, and space between sections. Align repeated content edges. Group related elements more closely than separate sections. Keep enough room for the primary product view to begin in the first desktop viewport. Avoid assigning every section a full viewport height.
+
+Centralize the agreed values in existing styles. A project brief can record the palette, type roles, layout widths, spacing, card surfaces, navigation behavior, and responsive changes in a short table. Keep the rationale for any deliberate exceptions.
+
+## 4.5 Floating navigation
+
+Start with a centered sticky capsule separated from the viewport edges. Use a subtle translucent background and backdrop blur where legible. Provide an opaque fallback when blur is unavailable or the surface gets too busy. Put the real icon and wordmark at the start, a few relevant anchors in the middle, and the main action at the end.
+
+Keep hover and active treatments restrained, with clear keyboard focus. Account for the header when jumping to an anchor. On narrow screens, collapse secondary links before the name or action clips. Keep the menu dismissible, preserve access to language switching when present, and check long names and zoom.
+
+## 4.6 Hero and product view
+
+Center the headline, short subtitle, and a single primary button on one vertical axis on desktop and mobile. Center the button itself and the text and icon inside it. Keep the group compact. Omit decorative labels above the title by default. Put secondary platform choices and optional QR codes in a selector or lower download area.
+
+Place one main product view immediately below. Use the full interface for orientation or a faithful crop when a control would otherwise be illegible. Preserve context around the action. Use a sharper source when needed. Never merge different screens into an invented product state. Keep the critical area visible without scrolling through unrelated content.
+
+## 4.7 Feature cards and product framing
+
+Default to one large rounded card per benefit. On desktop, put the heading and a short explanation on the left and the matching product view on the right. Keep the two text levels, content order, padding, radius, and alignment consistent across cards. Avoid decorative numbering or repetitive badges. Use another layout only when the content warrants it.
+
+Size the whole desktop card to fit below the sticky header with room above and below. Subtract navigation, outer margins, card padding, and any demo controls from the available height before sizing the visual. Preserve its aspect ratio and readable UI. If a complete device would be too small, use a focused crop or internal scrolling. Avoid forced `100vh`, a stretched device, or large empty frames around a short example.
+
+A phone frame is optional. When used, keep the entire frame in view at the showcase position. Fix status bars, navigation, and floating controls only when the product does. A static screenshot should look like an illustration of the app. Use separate, working website controls for switching examples.
+
+## 4.8 Motion and responsive behavior
+
+Stack copy above the product on mobile. Let the card grow naturally. Fit the preview to the available width and height while keeping text readable. Preserve the same reading order across screen sizes.
+
+Give a scrollable preview a discoverable edge or scrollbar. Support wheel, touch, and keyboard input, keep the last item reachable, and let the visitor continue scrolling the page. Make interactive tabs keyboard accessible, communicate the selected state, and keep focus predictable. Use motion only to show a change or explain a feature. Honor reduced motion and keep essential information available without autoplay.
+
+Review a desktop and narrow mobile rendering with real content. Check what a visitor reads first, whether the promised action or result is visible immediately, and whether the visitor can move on without getting stuck.
