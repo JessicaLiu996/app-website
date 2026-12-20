@@ -50,7 +50,7 @@ Decide how the approved material should look and behave. Read [Visual design and
 | --- | --- |
 | 4.1 Brand direction | Use the app, audience, and primary benefit to choose a recognizable visual mood. |
 | 4.2 Color and surfaces | Define backgrounds, text, accents, control states, texture, radii, and depth with readable contrast. |
-| 4.3 Typography | Use the shared six-role scale. Select licensed fonts, weights, fallbacks, line heights, and wrapping for this brand and its languages. |
+| 4.3 Typography | Use the [seven shared text roles](references/structure-and-visual.md#43-typography) with consistent desktop and mobile sizes and weights across apps. Choose typefaces and fallbacks for each brand and language. |
 | 4.4 Layout and spacing | Set content width, alignment, gutters, vertical rhythm, and the transition from copy to product. |
 | 4.5 Navigation | Default to a floating frosted-glass capsule with real branding, useful links, and the primary action. Adapt its finish to the brand. |
 | 4.6 Hero | Center the headline, subtitle, and one download button. Follow immediately with one legible product view. |

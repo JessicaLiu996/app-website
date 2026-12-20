@@ -18,20 +18,21 @@ Keep app screenshots and meaningful chart colors intact. Place ambient effects b
 
 ## 4.3 Typography
 
-Use the real wordmark or verified brand face for the identity. Default to one text family with appropriate script fallbacks for the rest of the site. Choose available, licensed fonts for this project. Document the weights and fallbacks required by each language.
+Use these seven roles as the default across apps. Apply the same sizes and weights wherever a role appears. Sizes are in CSS pixels. Equivalent rem values are fine. Preserve browser zoom.
 
-Start with this scale in CSS pixels.
+| Text role | Desktop | Mobile | Weight |
+| --- | ---: | ---: | ---: |
+| Hero title | 48 | 34 | 600 |
+| Hero subtitle | 16 | 15 | 400 |
+| Feature card title | 32 | 24 | 600 |
+| Feature card body | 16 | 15 | 400 |
+| Navigation text | 14 | 14 | 500 |
+| Download button | 16 | 14 | 600 |
+| Supporting text | 13 | 12 | 400 |
 
-| Role | Desktop | Mobile | Weight |
-| --- | ---: | ---: | --- |
-| Hero title | 64 | 40 | 700 |
-| Feature heading | 40 | 28 | 700 |
-| Subheading | 24 | 20 | 600 |
-| Body | 18 | 16 | 400 |
-| Navigation and buttons | 16 | 16 | 500–600 |
-| Supporting text | 14 | 14 | 400 |
-
-Start near 1.2 line height for headings and 1.6 for body copy. Use a consistent weight per role. Interpolate between desktop and mobile sizes. After fonts load, inspect real headings, long translations, numerals, and punctuation. Resolve poor breaks through copy, width, or shared scale adjustments. Avoid shrinking a single heading to make one card fit.
+- Choose licensed typefaces for the brand and languages. Default to one text family with fallbacks for each script. Verify that the required weights are available. Size the original wordmark or verified brand face separately. Preserve the product's typography in screenshots and interactive demos.
+- Start with line heights near 1.2 for headings and 1.6 for body copy. Choose breakpoints to fit the layout. Intermediate sizes may interpolate within each row's range. For a different typeface or language, adjust line height, text width, and wrapping first. Avoid shrinking a single heading to fit. Keep supporting text legible.
+- Define the scale in the project's CSS or style configuration. At mockup review and final QA, wait for fonts to load on desktop and mobile. Verify the rendered fonts, sizes, and weights. Check line breaks, numerals, punctuation, and readability in each language. Keep any confirmed exceptions local to that project.
 
 ## 4.4 Layout and spacing
 
