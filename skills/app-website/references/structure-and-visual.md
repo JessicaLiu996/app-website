@@ -54,7 +54,11 @@ Place one main product view immediately below. Use the full interface for orient
 
 ## 4.7 Feature cards and product framing
 
-Default to one large rounded card per benefit. On desktop, put the heading and a short explanation on the left and the matching product view on the right. Keep the two text levels, content order, padding, radius, and alignment consistent across cards. Avoid decorative numbering or repetitive badges. Use another layout only when the content warrants it.
+Default to one large rounded card per benefit. Pair a heading and a short explanation with the matching product view. Avoid decorative numbering or repetitive badges.
+
+On desktop, keep copy on the left across related cards when aligned headings help visitors scan or compare. To introduce a new topic or draw attention to a demonstration, the product view can lead on selected cards. Decide per section within each project. Alternation is optional, with no fixed starting point, frequency, or odd/even rule.
+
+When swapping columns, keep each element's width, text hierarchy, alignment, background treatment, padding, and corner radius consistent. Preserve the logical order of heading, explanation, and demo in the markup. Check adjacent cards together, including keyboard focus and the copy-first mobile layout.
 
 Size the whole desktop card to fit below the sticky header with room above and below. Subtract navigation, outer margins, card padding, and any demo controls from the available height before sizing the visual. Preserve its aspect ratio and readable UI. If a complete device would be too small, use a focused crop or internal scrolling. Avoid forced `100vh`, a stretched device, or large empty frames around a short example.
 

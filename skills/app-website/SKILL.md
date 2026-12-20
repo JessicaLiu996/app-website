@@ -54,7 +54,7 @@ Decide how the approved material should look and behave. Read [Visual design and
 | 4.4 Layout and spacing | Set content width, alignment, gutters, vertical rhythm, and the transition from copy to product. |
 | 4.5 Navigation | Default to a floating frosted-glass capsule with real branding, useful links, and the primary action. Adapt its finish to the brand. |
 | 4.6 Hero | Center the headline, subtitle, and one download button. Follow immediately with one legible product view. |
-| 4.7 Feature cards | Keep two levels of copy and one product demonstration together. Fit each desktop card below navigation and scroll long content inside the preview. |
+| 4.7 Feature cards | Pair a heading and short explanation with one demo. [Choose desktop column order by section](references/structure-and-visual.md#47-feature-cards-and-product-framing). Stack copy first on mobile. Fit desktop cards below navigation and scroll long content inside the preview. |
 | 4.8 Motion and responsiveness | Define tab changes, scrolling, focus, reduced motion, and the mobile reading order. |
 
 Record the chosen values and behavior in the project brief or existing style configuration. Apply them consistently across the site. Keep the palette, font names, background treatment, corner sizes, shadows, and decorative motion specific to the project. Use the shared baseline without asking for a new design brief on each revision.
